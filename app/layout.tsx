@@ -1,14 +1,21 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
+  variable: "--font-body",
+});
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  variable: "--font-heading",
 });
 
 export const metadata: Metadata = {
-  title: "JBadi Training | Personal Trainer",
-description: "Personal training and fitness coaching to help you build strength, confidence, and reach your goals.",
+  title: "J. Badi Training | Personal Trainer",
+  description:
+    "Science-based personal training designed to help you build strength, move better, and achieve lasting results.",
 };
 
 export default function RootLayout({
@@ -17,11 +24,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-  lang="en"
-  className={`${inter.className} h-full antialiased`}
+    <html lang="en" suppressHydrationWarning>
+      <body
+  className={`${inter.variable} ${manrope.variable} min-h-screen bg-zinc-950 text-white antialiased`}
 >
-      <body className="min-h-full flex flex-col">{children}</body>
+  {children}
+</body>
     </html>
   );
 }
