@@ -1,5 +1,6 @@
 import FadeIn from "./FadeIn";
-import { Mail, AtSign } from "lucide-react";
+import { Mail } from "lucide-react";
+import InstagramIcon from "./InstagramIcon";
 
 export default function Contact() {
   return (
@@ -34,8 +35,8 @@ export default function Contact() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-zinc-600 px-8 py-4 font-semibold text-white transition duration-300 hover:border-white"
             >
-              <AtSign size={18} />
-              jbaditraining
+              <InstagramIcon size={18} />
+              @jbaditraining
             </a>
           </div>
         </div>

@@ -14,10 +14,25 @@ const manrope = Manrope({
   display: "swap",
 });
 
+const description =
+  "Science-based personal training designed to help you build strength, move better, and achieve lasting results.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.jbaditraining.com"),
   title: "J. Badi Training | Personal Trainer",
-  description:
-    "Science-based personal training designed to help you build strength, move better, and achieve lasting results.",
+  description,
+  openGraph: {
+    title: "J. Badi Training | Personal Trainer",
+    description,
+    url: "/",
+    siteName: "J. Badi Training",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "J. Badi Training | Personal Trainer",
+    description,
+  },
 };
 
 export default function RootLayout({
