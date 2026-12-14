@@ -1,15 +1,19 @@
 import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import About from "@/components/About";
+import Services from "@/components/Services";
+import Testimonials from "@/components/Testimonials";
+import Contact from "@/components/Contact";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-zinc-950 text-white">
+    <main className="bg-zinc-950">
       <Navbar />
-
-      <section className="flex h-screen items-center justify-center">
-        <h1 className="text-6xl font-bold">
-          J. Badi Training
-        </h1>
-      </section>
+      <Hero />
+      <About />
+      <Services />
+      <Testimonials />
+      <Contact />
     </main>
   );
 }

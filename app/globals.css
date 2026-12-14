@@ -1,24 +1,30 @@
 @import "tailwindcss";
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+
+/* ---------- Theme ---------- */
+
 :root {
+  /* Brand Colors */
   --background: #09090b;
   --surface: #18181b;
   --card: #27272a;
-  --border: #3f3f46;
+  --border: #52525b;
 
   --text: #ffffff;
   --muted: #d4d4d8;
-
-  --accent: #10b981;
+  --subtle: #a1a1aa;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--text);
+}
+
+/* ---------- Global Styles ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 html {
@@ -40,6 +46,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading), sans-serif;
+  letter-spacing: -0.03em;
 }
 
 section {

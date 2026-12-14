@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
-import { Inter, Manrope } from "next/font/google";
+import { Plus_Jakarta_Sans, Manrope } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
+const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-body",
+  display: "swap",
 });
 
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-heading",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -24,12 +26,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en">
       <body
-  className={`${inter.variable} ${manrope.variable} min-h-screen bg-zinc-950 text-white antialiased`}
->
-  {children}
-</body>
+        className={`${plusJakarta.variable} ${manrope.variable} bg-zinc-950 text-white antialiased`}
+      >
+        {children}
+      </body>
     </html>
   );
 }
